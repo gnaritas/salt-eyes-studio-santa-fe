@@ -84,7 +84,7 @@ FOOTER = f'''</main>
     <p class="fbrand">{EYE_GLYPH} Salt Eyes Studio — a fine jewelry studio, workshops and a gathering space for makers in Santa Fe, New Mexico.</p>
     <address class="fnap">{esc(ADDR_FULL)} · <a href="{MAILTO}">{EMAIL}</a> · <a href="{IG}">Instagram {esc(IG_H)}</a></address>
     <p class="fhrs">Opened November 14, 2026 · {esc(NEWS_LINE)}</p>
-    <p class="footline">{esc(ADDR1)}, Santa Fe, NM 87505</p>
+    <p class="footline">Lena Street arts district · Santa Fe, New Mexico</p>
   </div>
 </footer>
 </body>

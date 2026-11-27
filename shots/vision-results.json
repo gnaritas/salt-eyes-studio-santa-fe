@@ -1,0 +1,92 @@
+[
+ {
+  "shot": "contact_desktop.png",
+  "verdict": "DEFECTS",
+  "text": "The text \"1701 Lena Street, Santa Fe, NM 87505\" in the footer is cut off at the bottom.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "shot": "fine-jewelry_desktop.png",
+  "verdict": "DEFECTS",
+  "text": "The footer contains a duplicate line of text: \"1701 Lena Street, Santa Fe, NM 87505\" appears twice.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "shot": "gathering-space_desktop.png",
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "index_desktop.png",
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "notfound_desktop.png",
+  "verdict": "DEFECTS",
+  "text": "The footer contains redundant information: \"1701 Lena Street, Santa Fe, NM 87505\" is listed twice.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "shot": "privacy_desktop.png",
+  "verdict": "DEFECTS",
+  "text": "The footer text \"1701 Lena Street, Santa Fe, NM 87505\" is duplicated.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "shot": "thanks_desktop.png",
+  "verdict": "DEFECTS",
+  "text": "The footer has duplicate information: \"1701 Lena Street, Santa Fe, NM 87505\" is listed twice.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "shot": "visit_desktop.png",
+  "verdict": "DEFECTS",
+  "text": "The footer text \"Opened November 14, 2026 \u00b7 Studio news & workshop dates: Instagram @saltgrassjewelry\" is clipped on the right side.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "shot": "workshops_desktop.png",
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "contact_mobile.png",
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "fine-jewelry_mobile.png",
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "gathering-space_mobile.png",
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "index_mobile.png",
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "notfound_mobile.png",
+  "verdict": "DEFECTS",
+  "text": "The following defects were found:\n- The \"Gathering space\" text in the top navigation is clipped.\n- The \"Email the studio\" button in the top navigation is clipped.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "shot": "privacy_mobile.png",
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "thanks_mobile.png",
+  "verdict": "DEFECTS",
+  "text": "The text \"Gathering space\" in the header navigation is clipped.\nThe text \"Instagram\" in the footer is clipped.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "shot": "visit_mobile.png",
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "workshops_mobile.png",
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ }
+]
