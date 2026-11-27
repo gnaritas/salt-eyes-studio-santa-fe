@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /thanks
+Disallow: /open
+Disallow: /healthz
+
+Sitemap: https://salt-eyes-studio-santa-fe-demo.up.railway.app/sitemap.xml

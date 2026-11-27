@@ -1,0 +1,9 @@
+{
+  "name": "salt-eyes-studio-santa-fe-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Salt Eyes Studio — Santa Fe NM — fine jewelry studio, workshops & maker gathering space (template v2)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
