@@ -19,6 +19,7 @@ a:hover{color:var(--turq-hi)}
 img{max-width:100%;height:auto}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 .skip{position:absolute;left:-9999px}
+html,body{overflow-x:clip}
 .skip:focus{left:12px;top:12px;background:var(--gold);color:#fff;padding:8px 14px;border-radius:8px;z-index:9}
 address{font-style:normal}
 
