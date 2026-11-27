@@ -27,6 +27,7 @@ IG_H = FACTS["ig_handle"]
 OG_URL = ORIGIN + "/og.png"
 MAPQ = "https://www.google.com/maps?q=" + ADDR1.replace(" ", "+") + "+Santa+Fe,+NM+87505&output=embed"
 NEWS_LINE = "Studio news & workshop dates: Instagram " + IG_H
+NEWS_LINE_SHORT = "Studio news & workshop dates announced on Instagram"
 
 def esc(s): return html.escape(str(s), quote=True)
 
@@ -83,7 +84,7 @@ FOOTER = f'''</main>
   <div class="fwrap">
     <p class="fbrand">{EYE_GLYPH} Salt Eyes Studio — a fine jewelry studio, workshops and a gathering space for makers in Santa Fe, New Mexico.</p>
     <address class="fnap">{esc(ADDR_FULL)} · <a href="{MAILTO}">{EMAIL}</a> · <a href="{IG}">Instagram {esc(IG_H)}</a></address>
-    <p class="fhrs">Opened November 14, 2026 · {esc(NEWS_LINE)}</p>
+    <p class="fhrs">Opened November 14, 2026 · {esc(NEWS_LINE_SHORT)}</p>
     <p class="footline">Lena Street arts district · Santa Fe, New Mexico</p>
   </div>
 </footer>
