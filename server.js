@@ -121,13 +121,20 @@ createServer(async (req, res) => {
     try { gif = readFileSync(join(PUB, "pixel.gif")); }
     catch { return send(res, 404, "no pixel", "text/plain"); }
     const ip = (req.headers["x-forwarded-for"] || "").split(",")[0].trim() || (req.socket && req.socket.remoteAddress) || "";
-    console.log("OPEN", (req.query && req.query.t) || "none", ip);
+    // token parsed from the URL (plain node http has NO req.query); canonical OPEN JSON line = funnel_aggregate format (t_cad1f16e 2026-11-28)
+    const tq = new URLSearchParams((req.url || "").split("?")[1] || "");
+    console.log("OPEN " + SITE + " " + JSON.stringify({ t: (tq.get("t") || "").slice(0, 120), ip: ip, ua: (req.headers["user-agent"] || "").slice(0, 60), ts: new Date().toISOString() }));
     res.writeHead(200, {
       "Content-Type": "image/gif", "Content-Length": gif.length,
       "Cache-Control": "no-store, no-cache, no-cache=Set-Cookie, private, max-age=0",
       Expires: "0", Pragma: "no-cache", "X-Robots-Tag": "noindex, nofollow",
     });
     return res.end(gif);
+  }
+  // canonical CLICK line: funnel_aggregate parses CLICK <label> {json}; c = utm_content (t_cad1f16e 2026-11-28)
+  if ((req.url || "").indexOf("utm_") !== -1 && (req.method === "GET" || req.method === "HEAD")) {
+    const cq = new URLSearchParams((req.url || "").split("?")[1] || "");
+    console.log("CLICK " + SITE + " " + JSON.stringify({ c: (cq.get("utm_content") || "").slice(0, 120), path: pathname.slice(0, 100), ua: (req.headers["user-agent"] || "").slice(0, 60), ts: new Date().toISOString() }));
   }
   if (req.method === "POST" && pathname === "/contact") return handleContact(req, res);
   if (req.method !== "GET" && req.method !== "HEAD") return send(res, 405, "method not allowed", "text/plain");
