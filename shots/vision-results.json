@@ -70,19 +70,9 @@
   "text": "VERDICT: CLEAN"
  },
  {
-  "shot": "thanks_desktop.png",
-  "verdict": "DEFECTS",
-  "text": "The text \"Instagram @saltgrassjewelry\" is duplicated verbatim in the footer, appearing twice in the same column.\n\nVERDICT: DEFECTS"
- },
- {
   "shot": "visit_desktop.png",
   "verdict": "CLEAN",
   "text": "VERDICT: CLEAN"
- },
- {
-  "shot": "notfound_mobile.png",
-  "verdict": "DEFECTS",
-  "text": "The following defects were found:\n- The navigation item \"Gathering space\" is clipped on the right side.\n- The text \"Start over from somewhere it is:\" is clipped on the right side.\n- The text \"Studio news & workshop dates: Instagram\" is clipped on the right side.\n\nVERDICT: DEFECTS"
  },
  {
   "shot": "thanks_mobile.png",
@@ -93,5 +83,15 @@
   "shot": "og.png",
   "verdict": "CLEAN",
   "text": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "thanks_desktop.png",
+  "verdict": "CLEAN",
+  "text": "No defects found.\n\nVERDICT: CLEAN"
+ },
+ {
+  "shot": "notfound_mobile.png",
+  "verdict": "DEFECTS",
+  "text": "Here are the visual and layout defects:\n\n*   **Broken nav or footer:** The navigation items \"Gathering space\" and \"Email the studio\" are clipped on the right side of the screen, indicating the navigation is not fully responsive or is overflowing its container.\n\nVERDICT: DEFECTS"
  }
 ]

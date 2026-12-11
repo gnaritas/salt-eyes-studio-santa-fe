@@ -1,0 +1,29 @@
+{
+ "slug": "salt-eyes-studio-santa-fe",
+ "matched_name": "Salt Eyes Studio",
+ "harvested_at": "2026-12-11",
+ "method": "owner-channel hunt (card t_b98da71f): sister-brand Facebook page facebook.com/saltgrassjewelry photo feed (interiors 917384548/921142940/920608843, avif tail, studio-era IDs) + Instagram carousel instagram.com/saltgrassjewelry/p/DfdY9uDjxm6 (grand-opening flyer 896155433; same flyer on FB post 1138222105230606)",
+ "attribution_note": "No own GBP listing (multi-tenant building pid, website field empty). All photos self-published by the owner on the studio announcing channels; interiors carry no competing signage (brick-barrel check pass).",
+ "photos": [
+  {
+   "file": "studio-interior-1.jpg",
+   "bytes": 148035,
+   "alt": "Interior of the studio gallery space \u2014 a styled table with jewelry trays, a paper lantern lamp and a window"
+  },
+  {
+   "file": "studio-interior-2.jpg",
+   "bytes": 112384,
+   "alt": "Interior of the studio gathering room \u2014 a white adobe-style fireplace and wood floors"
+  },
+  {
+   "file": "studio-interior-3.jpg",
+   "bytes": 140348,
+   "alt": "Interior of the studio event space \u2014 a wooden sideboard, oval mirror, plant and chair"
+  },
+  {
+   "file": "grand-opening-flyer.jpg",
+   "bytes": 137963,
+   "alt": "Grand opening flyer: Salt Eyes Studio, November 14, 2-7 PM, 1701 Lena Street, Santa Fe"
+  }
+ ]
+}
